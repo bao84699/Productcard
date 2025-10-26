@@ -1,0 +1,208 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #d3f0ff;
+}
+
+.tieu-de {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.the-san-pham {
+  position: relative;
+  width: 500px;
+  height: 700px;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.nen {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.noi-dung {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.hinh-anh {
+  position: absolute;
+  bottom: 0;
+}
+
+.chai {
+  position: relative;
+  z-index: 2;
+  width: 480px;
+  transition: transform 0.5s ease;
+  filter: drop-shadow(0 15px 25px rgba(0, 0, 0, 0.35));
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.sua-trai, .sua-phai {
+  position: absolute;
+  bottom: 1px;
+  width: 450px;
+  opacity: 0.95;
+  transition: transform 0.4s ease;
+}
+
+.sua-trai {
+  left: 25px;
+  bottom: 1px;
+  z-index: 1;
+}
+
+.sua-phai {
+  top: 300px;
+  bottom: 1px;
+  left: 1px;
+  width: 550px;
+  height: 400;
+  z-index: 2;
+}
+
+.chu {
+  position: absolute;
+  color: #0b2b5a;
+  z-index: 5;
+  top: 20px;
+  left: 55px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+    position: absolute;         
+  background: rgba(255, 255, 255, 0.6); /* nền trong mờ nhẹ */
+  backdrop-filter: blur(6px);  /* hiệu ứng kính mờ sang trọng */
+  padding: 20px 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  max-width: 400px;
+  transition: all 0.4s ease;
+  height: 220px;
+}
+
+.tieu-de {
+  font-size: 58px;
+  line-height: 1.1;
+  font-weight: bold;
+  width: 400px;
+}
+
+.mo-ta {
+  font-size: 16px;
+  color: #3c3a3a;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  line-height: 1.5;
+  width: 400px;
+  text-align: center;
+  vertical-align: middle;
+  color: rgb(58, 78, 107);
+}
+
+.gia {
+  margin-top: 8px;
+  font-size: 18px;
+  color: #2f6b2f;
+  font-weight: bold;
+  vertical-align: middle;
+  text-align: center;
+}
+.nut-mua {
+  margin-top: 15px;
+  padding: 12px 28px;
+  background: linear-gradient(135deg, #0b2b5a, #2f6b2f);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.nut-mua:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgba(47,107,47,0.6);
+  background: linear-gradient(135deg, #2f6b2f, #0b2b5a);
+}
+
+.nut-mua:active {
+  transform: scale(0.95);
+}
+
+.chu:hover {
+  border-color: #8ec9ff;
+  box-shadow: 
+    0 0 10px #8ec9ff,
+    0 0 20px #8ec9ff,
+    0 0 30px #8ec9ff;
+}
+.chai:hover {
+  transform: scale(1.05);
+  filter: drop-shadow(0 20px 35px rgba(0, 0, 0, 0.45));
+}
+.vitamin {
+  position: absolute;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transform: scale(0.5);
+  transition: all 0.6s ease;
+  pointer-events: none;
+  z-index: 10; /* cao nhất */
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.8);
+}
+
+.vitamin:nth-of-type(4) { background: radial-gradient(circle at 30% 30%, #fff, #ff9a3c); } 
+.vitamin:nth-of-type(5) { background: radial-gradient(circle at 30% 30%, #fff, #3cb371); } 
+.vitamin:nth-of-type(6) { background: radial-gradient(circle at 30% 30%, #fff, #6ec6ff); } 
+.vitamin:nth-of-type(7) { background: radial-gradient(circle at 30% 30%, #fff, #ff4d4d); } 
+.vitamin:nth-of-type(8) { background: radial-gradient(circle at 30% 30%, #fff, #ba55d3); } 
+.vitamin:nth-of-type(9) { background: radial-gradient(circle at 30% 30%, #fff, #ffd700); } 
+
+.vitamin:nth-of-type(4) { top: 100px; left: 150px; }
+.vitamin:nth-of-type(5) { top: 150px; left: 300px; }
+.vitamin:nth-of-type(6) { top: 250px; left: 120px; }
+.vitamin:nth-of-type(7) { top: 280px; left: 350px; }
+.vitamin:nth-of-type(8) { top: 380px; left: 200px; }
+.vitamin:nth-of-type(9) { top: 420px; left: 280px; }
+
+.hinh-anh:hover .vitamin {
+  opacity: 1;
+  transform: scale(1.1);
+  animation: bayquanh 3s ease-in-out infinite;
+}
+
+@keyframes bayquanh {
+  0%, 100% { transform: translate(0, 0) scale(1.1); }
+  25% { transform: translate(8px, -15px) scale(1.15); }
+  50% { transform: translate(-8px, 10px) scale(1.1); }
+  75% { transform: translate(5px, 15px) scale(1.05); }
+}
